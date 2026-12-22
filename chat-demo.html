@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" dir="rtl" data-skin="neon">
+
+<!-- Mirrored from https://netmakers.pl/tensilo-wm/rtl/chat-demo.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 23:14:13 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="demo-mode" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chat demo screen | Tensilo</title>
+  <meta name="description" content="Assistant screen of the Tensilo HTML template with sample questions and pre-written answers.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07090f">
+  <meta name="recaptcha-site-key" content="">
+  <meta property="og:title" content="Chat demo screen | Tensilo">
+  <meta property="og:description" content="Assistant screen of the Tensilo HTML template with sample questions and pre-written answers.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.min.css">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var s=JSON.parse(localStorage.getItem('tensilo-settings')||'{}');if(!s||typeof s!=='object'||Array.isArray(s))s={};var k=["neon","aurora","ember","ultra","solar","mono"];d.dataset.skin=k.indexOf(s.skin)>-1?s.skin:(d.getAttribute('data-skin-default')||'neon');var t=(s.theme==='dark'||s.theme==='light')?s.theme:(d.getAttribute('data-theme-default')||'dark');if(t==='light')d.dataset.theme='light';if(s.motion==='off')d.classList.add('calm')}catch(e){}})();</script>
+</head>
+<body class="is-app">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <main id="main">
+    <section class="cd">
+      <aside class="cd__side">
+        <a class="logo" href="index.html"><svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 10h14M16 10v13" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="23" cy="22" r="2.6" fill="var(--accent-2)"/></svg><span>Tensilo</span></a>
+        <p class="docs__g">Workspaces</p>
+        <ul class="cd__ws">
+          <li><a href="chat-demo.html" aria-current="page"><span class="cd__dot" style="--h:0"></span>Support</a></li>
+          <li><a href="chat-demo.html"><span class="cd__dot" style="--h:80"></span>Engineering</a></li>
+          <li><a href="chat-demo.html"><span class="cd__dot" style="--h:160"></span>People</a></li>
+          <li><a href="chat-demo.html"><span class="cd__dot" style="--h:240"></span>Sales</a></li>
+        </ul>
+        <p class="docs__g">Recent chats</p>
+        <ul class="cd__recent">
+          <li><a href="chat-demo.html">Refund for damaged parcel</a></li>
+          <li><a href="chat-demo.html">EU invoice export bug</a></li>
+          <li><a href="chat-demo.html">Onboarding checklist</a></li>
+        </ul>
+      </aside>
+      <div class="cd__main" data-cd>
+        <div class="cd__head">
+          <h1 class="h4">Support workspace</h1>
+          <p class="sample"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg>Sample screen: questions and answers are pre-written, nothing is generated or sent</p>
+        </div>
+        <ol class="cd__log" data-cd-log aria-live="polite" aria-label="Conversation">
+          <li class="msg msg--ai"><span class="msg__av" aria-hidden="true"><svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 10h14M16 10v13" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="23" cy="22" r="2.6" fill="var(--accent-2)"/></svg></span>
+            <div class="msg__b">
+              <p class="sr">Assistant:</p>
+              <p>Hi! Pick a question below to see how answers with sources look.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="cd__ask">
+          <p class="small" id="cd-l">Sample questions</p>
+          <div class="chips" role="group" aria-labelledby="cd-l">
+            <button type="button" data-cd-q="0">How do I rotate an API key?</button>
+            <button type="button" data-cd-q="1">What happens when I hit my spend limit?</button>
+            <button type="button" data-cd-q="2">Can I keep data in the EU?</button>
+          </div>
+        </div>
+        <script type="application/json" data-cd-data>[["How do I rotate an API key?","Create a new key in the console under API keys, deploy it, then revoke the old one. Both keys work until you revoke.","Security guide · Keys"],["What happens when I hit my spend limit?","Requests return 429 with the code spend_limit_reached until the next month or until an owner raises the limit.","Billing guide · Limits"],["Can I keep data in the EU?","Yes. Choose eu-central when you create a project. Requests, logs and files stay in Frankfurt.","Data residency guide"]]</script>
+      </div>
+    </section>
+  </main>
+  <footer class="foot foot--simple">
+    <div class="wrap foot__bar">
+      <p>© 2026 Tensilo Labs, Inc. A sample company for this template: product names, models, prices and figures are examples.</p>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="acceptable-use.html">Acceptable use</a></li>
+        <li><a href="https://netmakers.pl/tensilo-wm/chat-demo.html" data-rtl-link>LTR version</a></li>
+      </ul>
+    </div>
+  </footer>
+  <aside class="set" data-set aria-label="Style settings">
+    <button class="set__tab" type="button" data-set-toggle aria-expanded="false" aria-controls="set-body" aria-label="Style settings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></button>
+    <div class="set__body" id="set-body" inert>
+      <p class="set__t">Theme settings</p>
+      <div>
+        <p class="set__l" id="set-skin">Accent colours</p>
+        <div class="set__skins" role="group" aria-labelledby="set-skin">
+          <button type="button" data-skin-set="neon" style="--a:#22d3e6;--b:#ff4fd8" aria-pressed="true" aria-label="Neon: cyan and magenta"></button>
+          <button type="button" data-skin-set="aurora" style="--a:#3ee08f;--b:#22d3e6" aria-pressed="false" aria-label="Aurora: green and cyan"></button>
+          <button type="button" data-skin-set="ember" style="--a:#ff8a3d;--b:#ff4f7b" aria-pressed="false" aria-label="Ember: orange and coral"></button>
+          <button type="button" data-skin-set="ultra" style="--a:#a58bff;--b:#3ee0c8" aria-pressed="false" aria-label="Ultra: violet and aqua"></button>
+          <button type="button" data-skin-set="solar" style="--a:#ffd23f;--b:#ff6b3d" aria-pressed="false" aria-label="Solar: yellow and orange"></button>
+          <button type="button" data-skin-set="mono" style="--a:#e6e8ee;--b:#9aa3b5" aria-pressed="false" aria-label="Mono: white and grey"></button>
+        </div>
+      </div>
+      <div>
+        <p class="set__l" id="set-mode">Mode</p>
+        <div class="set__seg" role="group" aria-labelledby="set-mode">
+          <button type="button" data-theme-set="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-theme-set="light" aria-pressed="false">Light</button>
+        </div>
+      </div>
+      <div>
+        <p class="set__l" id="set-motion">Motion</p>
+        <div class="set__seg" role="group" aria-labelledby="set-motion">
+          <button type="button" data-motion-set="on" aria-pressed="true">Full</button>
+          <button type="button" data-motion-set="off" aria-pressed="false">Reduced</button>
+        </div>
+      </div>
+      <button class="set__reset" type="button" data-set-reset>Reset</button>
+    <a class="btn btn--accent btn--sm set__buy" href="https://wrapmarket.com/item/tensilo-ai-product-api-developer-tool-html-template-WJ3JN6X48" target="_blank" rel="noopener">Buy on WrapMarket</a>
+    </div>
+  </aside>
+  <div class="cmd" data-cmd hidden>
+    <div class="cmd__bg" data-cmd-close></div>
+    <div class="cmd__box" role="dialog" aria-modal="true" aria-labelledby="cmd-t">
+      <h2 class="sr" id="cmd-t">Search pages</h2>
+      <div class="cmd__in"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><label class="sr" for="cmd-q">Search pages</label>
+        <input id="cmd-q" type="search" placeholder="Search pages…" autocomplete="off" role="combobox" aria-expanded="true" aria-autocomplete="list" aria-controls="cmd-list" data-cmd-q>
+        <button class="iconbtn cmd__x" type="button" data-cmd-close aria-label="Close search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <ul class="cmd__list" id="cmd-list" data-cmd-list role="listbox" aria-label="Pages"></ul>
+      <p class="sr" data-cmd-count role="status" aria-live="polite"></p>
+      <p class="cmd__empty" data-cmd-empty hidden>No page matches. Try “pricing” or “docs”.</p>
+      <p class="cmd__foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span><span><kbd>Ctrl</kbd><kbd>K</kbd> opens this anywhere</span></p>
+    </div>
+  </div>
+  <a class="totop" href="#main" data-totop aria-label="Back to top"><svg class="ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/></svg><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+  <script src="assets/js/pages.js" defer></script>
+  <script src="assets/js/main.min.js" defer></script>
+</body>
+
+<!-- Mirrored from https://netmakers.pl/tensilo-wm/rtl/chat-demo.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 23:14:13 GMT -->
+</html>
